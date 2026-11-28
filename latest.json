@@ -1,14 +1,17 @@
 {
-    "version": "2.1.2",
-    "released": "2026-11-18",
+    "version": "2.2.0",
+    "released": "2026-11-28",
     "notes": [
-        "Virtual airlines: check-out works again for 777 pilots. TechLog and the airline host no longer refuse a plane over the catalogue fingerprint.",
-        "Airline hosts from 2.1.1 or earlier work with 2.1.2 without an update."
+        "A new Cabin page: decks, seat classes and a cabin layout per airframe.",
+        "Bank and pitch in flight reports and airline reports.",
+        "The night shift now looks after your whole fleet.",
+        "PMDG hydraulics and oil follow the aircraft; Service has Set level.",
+        "Airline hosts from before keep working; update the host for bank and pitch."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.1.2",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.2.0",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.1.2/TechLog-Setup-v2.1.2.exe",
-        "sha256": "C066B563BEA302CB1FBC6288B1BF60F876374F3227C9B23C65F488C0F644CE86",
-        "size": 169232257
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.2.0/TechLog-Setup-v2.2.0.exe",
+        "sha256": "A718419A8EF978AE5C20FA8D7CDF437604FC6D3FED0E6A9C119080F324A7E195",
+        "size": 169319297
     }
 }
