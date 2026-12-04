@@ -1,17 +1,17 @@
 {
-    "version": "2.2.0",
-    "released": "2026-11-28",
+    "version": "2.3.0",
+    "released": "2026-12-04",
     "notes": [
-        "A new Cabin page: decks, seat classes and a cabin layout per airframe.",
-        "Bank and pitch in flight reports and airline reports.",
-        "The night shift now looks after your whole fleet.",
-        "PMDG hydraulics and oil follow the aircraft; Service has Set level.",
-        "Airline hosts from before keep working; update the host for bank and pitch."
+        "TechLog VA: virtual airlines with no host to run.",
+        "Own airline host? Back it up before updating, then move it across.",
+        "A new iniBuilds A350-900 cabin.",
+        "False FSLabs A321neo overweight landings fixed.",
+        "FlyByWire and Headwind flap settings read correctly."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.2.0",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.0",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.2.0/TechLog-Setup-v2.2.0.exe",
-        "sha256": "A718419A8EF978AE5C20FA8D7CDF437604FC6D3FED0E6A9C119080F324A7E195",
-        "size": 169319297
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.0/TechLog-Setup-v2.3.0.exe",
+        "sha256": "2AA1DF055D687F866F0D949003CA0779866D24E7E233207AF17808577001B70C",
+        "size": 169450369
     }
 }
