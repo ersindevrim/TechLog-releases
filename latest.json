@@ -1,17 +1,13 @@
 {
-    "version": "2.3.0",
-    "released": "2026-12-04",
+    "version": "2.3.1",
+    "released": "2026-12-05",
     "notes": [
-        "TechLog VA: virtual airlines with no host to run.",
-        "Own airline host? Back it up before updating, then move it across.",
-        "A new iniBuilds A350-900 cabin.",
-        "False FSLabs A321neo overweight landings fixed.",
-        "FlyByWire and Headwind flap settings read correctly."
+        "TechLog VA: performance improvements."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.0",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.1",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.0/TechLog-Setup-v2.3.0.exe",
-        "sha256": "2AA1DF055D687F866F0D949003CA0779866D24E7E233207AF17808577001B70C",
-        "size": 169450369
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.1/TechLog-Setup-v2.3.1.exe",
+        "sha256": "7FCB36557AFBBD302B9B9EE9AA981F6FBDAB869659893F770D19F7923070E687",
+        "size": 169457537
     }
 }
