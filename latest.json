@@ -1,13 +1,16 @@
 {
-    "version": "2.3.1",
+    "version": "2.3.2",
     "released": "2026-12-05",
     "notes": [
-        "TechLog VA: performance improvements."
+        "Change the age of several aircraft at once, and set a starting age for new ones.",
+        "Maintenance on your other aircraft finishes without loading them.",
+        "TFDi MD-11: N1 limits and freighter weights corrected.",
+        "Virtual airlines: the Airline page loads when you open it; Flying now shows only planes sending a position."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.1",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.2",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.1/TechLog-Setup-v2.3.1.exe",
-        "sha256": "7FCB36557AFBBD302B9B9EE9AA981F6FBDAB869659893F770D19F7923070E687",
-        "size": 169457537
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.2/TechLog-Setup-v2.3.2.exe",
+        "sha256": "034894C9F0FCE875E5BEE5E420D341D0B68F9C9A589984940CEB994F87CE740F",
+        "size": 169471873
     }
 }
