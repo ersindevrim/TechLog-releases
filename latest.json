@@ -1,16 +1,17 @@
 {
-    "version": "2.3.3",
-    "released": "2026-12-06",
+    "version": "2.3.4",
+    "released": "2026-12-08",
     "notes": [
-        "The airline flies real routes while you are away, from each group's base.",
-        "Airline flights are complete: runway, wind, touchdown, take-off, gates and a track.",
-        "A new flight report with Flight, Takeoff & landing, Aircraft and Timeline tabs.",
-        "Virtual airlines: importing planes with a progress bar, and maintenance on many planes improved."
+        "Plan your own weekly airline schedule for the aircraft in a group.",
+        "Used aircraft can be set by flight hours and cycles, not only by age.",
+        "The SimBrief plan imports itself when an aircraft loads and at engine start.",
+        "A changed registration no longer splits a flight: TechLog asks you.",
+        "Fixed: TechLog stuck on starting when an earlier run was left behind."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.3",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.4",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.3/TechLog-Setup-v2.3.3.exe",
-        "sha256": "ACFFE051A2CC911AE64921C44285C300E3C0C3304C473878FF76B43D5A6527B6",
-        "size": 169728385
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.4/TechLog-Setup-v2.3.4.exe",
+        "sha256": "3AC86AF6949D0572A2CB793D305BB06618B29078D11B3AF97D5FDBAB6ED61128",
+        "size": 169821057
     }
 }
