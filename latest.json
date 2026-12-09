@@ -1,17 +1,17 @@
 {
-    "version": "2.3.4",
-    "released": "2026-12-08",
-    "notes": [
-        "Plan your own weekly airline schedule for the aircraft in a group.",
-        "Used aircraft can be set by flight hours and cycles, not only by age.",
-        "The SimBrief plan imports itself when an aircraft loads and at engine start.",
-        "A changed registration no longer splits a flight: TechLog asks you.",
-        "Fixed: TechLog stuck on starting when an earlier run was left behind."
-    ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.4",
-    "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.4/TechLog-Setup-v2.3.4.exe",
-        "sha256": "3AC86AF6949D0572A2CB793D305BB06618B29078D11B3AF97D5FDBAB6ED61128",
-        "size": 169821057
-    }
+    "version":  "2.3.5",
+    "released":  "2026-12-09",
+    "notes":  [
+                  "Airline maintenance for virtual airlines: service, defer and fix, done overnight.",
+                  "Dispatch can assign a flight to a pilot; it is done when they fly it.",
+                  "Manage is four pages, and Statistics compares a pilot with the airline.",
+                  "MD-11 flap positions and speeds corrected; iFly 737 MAX gets its last fuel back.",
+                  "Flights record more: transponder code, seat belt sign, engines, wind and fuel along the track."
+              ],
+    "page":  "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.5",
+    "installer":  {
+                      "url":  "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.5/TechLog-Setup-v2.3.5.exe",
+                      "sha256":  "40C873418B5E9EA90843FC448F5CA7A35B681C0ECA5C27A77CDFB35A25D97E7C",
+                      "size":  169835393
+                  }
 }
