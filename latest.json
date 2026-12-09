@@ -1,15 +1,15 @@
 {
-    "version":  "2.3.6",
+    "version":  "2.3.7",
     "released":  "2026-12-09",
     "notes":  [
-                  "Tablets and phones can reach TechLog again: with Network access on, TechLog adds the Windows Firewall rule it needs, after one permission prompt.",
-                  "The console shows port 7720 for the tablet, not the engine\u0027s private port.",
-                  "Everything from 2.3.5 is included: airline maintenance, flight assignments, MD-11 flaps, iFly fuel."
+                  "Settings changed while flying a virtual airline\u0027s plane are kept: they go to your own tech log.",
+                  "Network access switched on while flying for an airline now lets tablets and phones in.",
+                  "The Windows Firewall question waits for the window instead of being skipped at start-up."
               ],
-    "page":  "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.6",
+    "page":  "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.7",
     "installer":  {
-                      "url":  "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.6/TechLog-Setup-v2.3.6.exe",
-                      "sha256":  "0C139E94D126E8D50F1E79679F01A7D37C6A3A6845F59E9B917A159E73825276",
-                      "size":  169836929
+                      "url":  "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.7/TechLog-Setup-v2.3.7.exe",
+                      "sha256":  "E3925C56EA7E8FAB09187D23755F52E8A5AADB7BD418E8B5D0ECD65EC5278BFB",
+                      "size":  169837953
                   }
 }
