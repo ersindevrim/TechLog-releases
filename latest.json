@@ -1,17 +1,15 @@
 {
-    "version":  "2.3.5",
+    "version":  "2.3.6",
     "released":  "2026-12-09",
     "notes":  [
-                  "Airline maintenance for virtual airlines: service, defer and fix, done overnight.",
-                  "Dispatch can assign a flight to a pilot; it is done when they fly it.",
-                  "Manage is four pages, and Statistics compares a pilot with the airline.",
-                  "MD-11 flap positions and speeds corrected; iFly 737 MAX gets its last fuel back.",
-                  "Flights record more: transponder code, seat belt sign, engines, wind and fuel along the track."
+                  "Tablets and phones can reach TechLog again: with Network access on, TechLog adds the Windows Firewall rule it needs, after one permission prompt.",
+                  "The console shows port 7720 for the tablet, not the engine\u0027s private port.",
+                  "Everything from 2.3.5 is included: airline maintenance, flight assignments, MD-11 flaps, iFly fuel."
               ],
-    "page":  "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.5",
+    "page":  "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.6",
     "installer":  {
-                      "url":  "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.5/TechLog-Setup-v2.3.5.exe",
-                      "sha256":  "40C873418B5E9EA90843FC448F5CA7A35B681C0ECA5C27A77CDFB35A25D97E7C",
-                      "size":  169835393
+                      "url":  "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.6/TechLog-Setup-v2.3.6.exe",
+                      "sha256":  "0C139E94D126E8D50F1E79679F01A7D37C6A3A6845F59E9B917A159E73825276",
+                      "size":  169836929
                   }
 }
