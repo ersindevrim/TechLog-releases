@@ -1,15 +1,16 @@
 {
-    "version":  "2.3.7",
-    "released":  "2026-12-09",
-    "notes":  [
-                  "Settings changed while flying a virtual airline\u0027s plane are kept: they go to your own tech log.",
-                  "Network access switched on while flying for an airline now lets tablets and phones in.",
-                  "The Windows Firewall question waits for the window instead of being skipped at start-up."
-              ],
-    "page":  "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.7",
-    "installer":  {
-                      "url":  "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.7/TechLog-Setup-v2.3.7.exe",
-                      "sha256":  "E3925C56EA7E8FAB09187D23755F52E8A5AADB7BD418E8B5D0ECD65EC5278BFB",
-                      "size":  169837953
-                  }
+    "version": "2.3.8",
+    "released": "2026-12-11",
+    "notes": [
+        "Virtual airlines: invite links with an expiry, a use limit and the role they give; approve many waiting pilots at once.",
+        "Virtual airlines: the members list pages and filters, and staff can change many members at once.",
+        "Virtual airlines: an optional rule suspends or removes pilots who stop flying, with a warning first.",
+        "The window fits narrow screens and tablets better."
+    ],
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.8",
+    "installer": {
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.8/TechLog-Setup-v2.3.8.exe",
+        "sha256": "2F89D79338300E40C5C48CDE0A6C88627DEA2ABCC5BBFE65CCADD48601239F97",
+        "size": 169852289
+    }
 }
