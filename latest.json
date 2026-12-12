@@ -1,16 +1,17 @@
 {
-    "version": "2.3.8",
-    "released": "2026-12-11",
+    "version": "2.3.9",
+    "released": "2026-12-12",
     "notes": [
-        "Virtual airlines: invite links with an expiry, a use limit and the role they give; approve many waiting pilots at once.",
-        "Virtual airlines: the members list pages and filters, and staff can change many members at once.",
-        "Virtual airlines: an optional rule suspends or removes pilots who stop flying, with a warning first.",
-        "The window fits narrow screens and tablets better."
+        "Other apps on your PC can read your tech log and send work orders, once you allow them.",
+        "Each airframe can have its own wear rate.",
+        "Flights now check your exterior lights (2 points a rule broken; switch off in Settings).",
+        "New sidebar, Status readings and Service page.",
+        "TechLog VA: large fleets open much faster."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.8",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.9",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.8/TechLog-Setup-v2.3.8.exe",
-        "sha256": "2F89D79338300E40C5C48CDE0A6C88627DEA2ABCC5BBFE65CCADD48601239F97",
-        "size": 169852289
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.9/TechLog-Setup-v2.3.9.exe",
+        "sha256": "4193B8CF6D92D3748A98FDD3359B3ADD0471F24D86B01D8FB69564B6A1521EEC",
+        "size": 169996673
     }
 }
