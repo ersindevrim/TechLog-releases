@@ -1,17 +1,13 @@
 {
-    "version": "2.3.9",
+    "version": "2.3.10",
     "released": "2026-12-12",
     "notes": [
-        "Other apps on your PC can read your tech log and send work orders, once you allow them.",
-        "Each airframe can have its own wear rate.",
-        "Flights now check your exterior lights (2 points a rule broken; switch off in Settings).",
-        "New sidebar, Status readings and Service page.",
-        "TechLog VA: large fleets open much faster."
+        "The exterior light switch is now in the TechLog window: Settings, Maintenance, \"Check the exterior lights\"."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.9",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.10",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.9/TechLog-Setup-v2.3.9.exe",
-        "sha256": "4193B8CF6D92D3748A98FDD3359B3ADD0471F24D86B01D8FB69564B6A1521EEC",
-        "size": 169996673
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.10/TechLog-Setup-v2.3.10.exe",
+        "sha256": "9B7D138EB85710B01C16C6D0D388F41E37735A31B970076D6974E4F48E25F371",
+        "size": 169996163
     }
 }
