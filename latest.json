@@ -1,13 +1,17 @@
 {
-    "version": "2.3.10",
-    "released": "2026-12-12",
+    "version": "2.4.0",
+    "released": "2026-12-15",
     "notes": [
-        "The exterior light switch is now in the TechLog window: Settings, Maintenance, \"Check the exterior lights\"."
+        "Aircraft now come in two groups: Main (failures go into the aircraft) and Lite (everything else: tech log, wear, MEL, flights, cockpit).",
+        "New Lite aircraft: the Microsoft / iniBuilds A320 V2, A321 and A330, with real engine figures, cockpit save and a Performance page.",
+        "New Lite aircraft: the Aerosoft A340-600. The BlueBird 757 is Lite too.",
+        "A new Add-ons page and a setup that shows the two groups.",
+        "Planes you fly for a virtual airline are kept in your own tech log."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.3.10",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.0",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.3.10/TechLog-Setup-v2.3.10.exe",
-        "sha256": "9B7D138EB85710B01C16C6D0D388F41E37735A31B970076D6974E4F48E25F371",
-        "size": 169996163
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.0/TechLog-Setup-v2.4.0.exe",
+        "sha256": "8A8ED22141D4EC9F4DD7CA293685CA5F6A40DBCD56312E1BF5C377D1FCFA10B6",
+        "size": 170252161
     }
 }
