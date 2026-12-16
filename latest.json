@@ -1,17 +1,16 @@
 {
-    "version": "2.4.0",
-    "released": "2026-12-15",
+    "version": "2.4.1",
+    "released": "2026-12-16",
     "notes": [
-        "Aircraft now come in two groups: Main (failures go into the aircraft) and Lite (everything else: tech log, wear, MEL, flights, cockpit).",
-        "New Lite aircraft: the Microsoft / iniBuilds A320 V2, A321 and A330, with real engine figures, cockpit save and a Performance page.",
-        "New Lite aircraft: the Aerosoft A340-600. The BlueBird 757 is Lite too.",
-        "A new Add-ons page and a setup that shows the two groups.",
-        "Planes you fly for a virtual airline are kept in your own tech log."
+        "Company aircraft now fly while TechLog is open: every aircraft that is not loaded in your sim, with no 12-hour wait.",
+        "A new Flying column and a Live map on the Airframes page.",
+        "A flight is logged when it lands. Load that aircraft mid-flight and the flight is dropped.",
+        "TechLog VA: the Owner and Admins can change their own employee ID."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.0",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.1",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.0/TechLog-Setup-v2.4.0.exe",
-        "sha256": "8A8ED22141D4EC9F4DD7CA293685CA5F6A40DBCD56312E1BF5C377D1FCFA10B6",
-        "size": 170252161
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.1/TechLog-Setup-v2.4.1.exe",
+        "sha256": "5D86B3F894370EC4EBC79959358CC6E75CB8976C6587FEAE6FCA559B2E541008",
+        "size": 170273665
     }
 }
