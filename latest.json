@@ -1,16 +1,16 @@
 {
-    "version": "2.4.1",
+    "version": "2.4.2",
     "released": "2026-12-16",
     "notes": [
-        "Company aircraft now fly while TechLog is open: every aircraft that is not loaded in your sim, with no 12-hour wait.",
-        "A new Flying column and a Live map on the Airframes page.",
-        "A flight is logged when it lands. Load that aircraft mid-flight and the flight is dropped.",
-        "TechLog VA: the Owner and Admins can change their own employee ID."
+        "With airline maintenance and Service on, the airline keeps tyres inflated while you are away.",
+        "Flat or nearly worn-out tyres and brakes are changed by the airline.",
+        "Aircraft already grounded by them are put right while TechLog runs.",
+        "Days away no longer undo a daily check that had inflated the tyres."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.1",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.2",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.1/TechLog-Setup-v2.4.1.exe",
-        "sha256": "5D86B3F894370EC4EBC79959358CC6E75CB8976C6587FEAE6FCA559B2E541008",
-        "size": 170273665
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.2/TechLog-Setup-v2.4.2.exe",
+        "sha256": "C8D30327658EDA46DD361E088A3A4847910C69B5DEF1A6CD0B61C322E7F02B4D",
+        "size": 170276225
     }
 }
