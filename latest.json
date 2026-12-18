@@ -1,16 +1,17 @@
 {
-    "version": "2.4.2",
-    "released": "2026-12-16",
+    "version": "2.4.3",
+    "released": "2026-12-18",
     "notes": [
-        "With airline maintenance and Service on, the airline keeps tyres inflated while you are away.",
-        "Flat or nearly worn-out tyres and brakes are changed by the airline.",
-        "Aircraft already grounded by them are put right while TechLog runs.",
-        "Days away no longer undo a daily check that had inflated the tyres."
+        "Full support for the iniBuilds A350 2.0.0: failures reach the aircraft again, using its own failure list.",
+        "A350 and A380: replace tyres, brakes and batteries in TechLog and the aircraft does it too; TechLog asks first because the aircraft replaces all of a kind at once.",
+        "The A350 2.0.0 has no gear failures; gear damage still wears tyres and brakes in your tech log.",
+        "A380: bird strike option (off by default) and more wear-driven failures. The A350 Performance page works in TechLog's window.",
+        "Hover a part to see what a flight takes off it; a fleet file adds many aircraft at once."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.2",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.3",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.2/TechLog-Setup-v2.4.2.exe",
-        "sha256": "C8D30327658EDA46DD361E088A3A4847910C69B5DEF1A6CD0B61C322E7F02B4D",
-        "size": 170276225
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.3/TechLog-Setup-v2.4.3.exe",
+        "sha256": "8337BF7564D02FDDF49E217EF0DE77DB3A0A72C7CC4CD6B4AECEBEAB82A622DB",
+        "size": 170457985
     }
 }
