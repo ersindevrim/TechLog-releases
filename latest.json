@@ -1,17 +1,16 @@
 {
-    "version": "2.4.3",
-    "released": "2026-12-18",
+    "version": "2.4.5",
+    "released": "2026-12-20",
     "notes": [
-        "Full support for the iniBuilds A350 2.0.0: failures reach the aircraft again, using its own failure list.",
-        "A350 and A380: replace tyres, brakes and batteries in TechLog and the aircraft does it too; TechLog asks first because the aircraft replaces all of a kind at once.",
-        "The A350 2.0.0 has no gear failures; gear damage still wears tyres and brakes in your tech log.",
-        "A380: bird strike option (off by default) and more wear-driven failures. The A350 Performance page works in TechLog's window.",
-        "Hover a part to see what a flight takes off it; a fleet file adds many aircraft at once."
+        "New aircraft: the iniBuilds Global Jet, with failures from worn parts, an MEL from the FAA's open list, Performance estimates, and Cabin, Cockpit and EFB pages.",
+        "Global Jet cabin in the new Showroom view, with real chairs, a divan, galley and lavatories.",
+        "New Fleet editor: every airframe in one sheet. Add rows, paste many, import or export a file, and delete airframes.",
+        "iniBuilds A350 volcanic ash reworked: rolled once in cruise, wash and inspection defects for each engine, and later engine faults."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.3",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.5",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.3/TechLog-Setup-v2.4.3.exe",
-        "sha256": "8337BF7564D02FDDF49E217EF0DE77DB3A0A72C7CC4CD6B4AECEBEAB82A622DB",
-        "size": 170457985
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.5/TechLog-Setup-v2.4.5.exe",
+        "sha256": "66BFB3C9904DAEBB2A8899BCB0DF8A08D0813293B094CDC16E5941DE486FEE2A",
+        "size": 170558849
     }
 }
