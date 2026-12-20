@@ -1,16 +1,15 @@
 {
-    "version": "2.4.5",
+    "version": "2.4.6",
     "released": "2026-12-20",
     "notes": [
-        "New aircraft: the iniBuilds Global Jet, with failures from worn parts, an MEL from the FAA's open list, Performance estimates, and Cabin, Cockpit and EFB pages.",
-        "Global Jet cabin in the new Showroom view, with real chairs, a divan, galley and lavatories.",
-        "New Fleet editor: every airframe in one sheet. Add rows, paste many, import or export a file, and delete airframes.",
-        "iniBuilds A350 volcanic ash reworked: rolled once in cruise, wash and inspection defects for each engine, and later engine faults."
+        "iniBuilds A350 volcanic ash now uses real ash warnings (SIGMETs), copied by TechLog's server once a day. No more dice.",
+        "Flying into an ash cloud is an encounter at once. 12 minutes within 25 km of one is an encounter too.",
+        "Less time near ash is logged with a recommendation to wash the engines, and it keeps adding up until they are washed."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.5",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.6",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.5/TechLog-Setup-v2.4.5.exe",
-        "sha256": "66BFB3C9904DAEBB2A8899BCB0DF8A08D0813293B094CDC16E5941DE486FEE2A",
-        "size": 170558849
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.6/TechLog-Setup-v2.4.6.exe",
+        "sha256": "411E793C8DBEF065B8678700E82A0ED11FE430286B3C425A15D2CEACC46D93E2",
+        "size": 170573185
     }
 }
