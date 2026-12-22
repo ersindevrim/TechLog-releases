@@ -1,15 +1,15 @@
 {
-    "version": "2.4.6",
-    "released": "2026-12-20",
+    "version": "2.4.7",
+    "released": "2026-12-22",
     "notes": [
-        "iniBuilds A350 volcanic ash now uses real ash warnings (SIGMETs), copied by TechLog's server once a day. No more dice.",
-        "Flying into an ash cloud is an encounter at once. 12 minutes within 25 km of one is an encounter too.",
-        "Less time near ash is logged with a recommendation to wash the engines, and it keeps adding up until they are washed."
+        "Fixed: the A340-300 raised exceedance inspections for a normal climb N1. They are undone.",
+        "Fixed: opening a long flight on a tablet in the sim could close the simulator.",
+        "The Fleet editor says how many rows of a file were added and how many are already in the log."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.6",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.7",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.6/TechLog-Setup-v2.4.6.exe",
-        "sha256": "411E793C8DBEF065B8678700E82A0ED11FE430286B3C425A15D2CEACC46D93E2",
-        "size": 170573185
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.7/TechLog-Setup-v2.4.7.exe",
+        "sha256": "663B43B6CBF2B46025DC1F0D6CE3D63970752D43EABEB09FE9C3D28FC8821D14",
+        "size": 170575233
     }
 }
