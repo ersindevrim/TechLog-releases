@@ -1,15 +1,16 @@
 {
-    "version": "2.4.7",
-    "released": "2026-12-22",
+    "version": "2.4.8",
+    "released": "2026-12-23",
     "notes": [
-        "Fixed: the A340-300 raised exceedance inspections for a normal climb N1. They are undone.",
-        "Fixed: opening a long flight on a tablet in the sim could close the simulator.",
-        "The Fleet editor says how many rows of a file were added and how many are already in the log."
+        "New: keep the cockpit as you left it (off by default, on the Cockpit page).",
+        "Fixed: reading a file in the Fleet editor and importing an airframe did nothing.",
+        "iniBuilds A340, A350 and A380: FLEX takeoffs are logged as FLEX.",
+        "Old update installers are deleted from the temporary folder."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.7",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.8",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.7/TechLog-Setup-v2.4.7.exe",
-        "sha256": "663B43B6CBF2B46025DC1F0D6CE3D63970752D43EABEB09FE9C3D28FC8821D14",
-        "size": 170575233
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.8/TechLog-Setup-v2.4.8.exe",
+        "sha256": "421AA75FD3B6A6666AE26E38A2750149C51406046EBD57861E33B22E42257941",
+        "size": 170592641
     }
 }
