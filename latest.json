@@ -1,16 +1,17 @@
 {
-    "version": "2.4.9",
-    "released": "2026-12-24",
+    "version": "2.4.10",
+    "released": "2026-12-28",
     "notes": [
-        "Screen reader and keyboard support: switches say on or off, and choices and lists work from the keyboard.",
-        "New accessibility mode (off by default): larger text, high contrast and words on the switches.",
-        "Keep the cockpit as I left it: on every aircraft, TechLog now waits 20 seconds before it puts the switches back. This fixes a sim crash when loading the FSL again.",
-        "Narrow screens: panels no longer run off the edge."
+        "New aircraft: the Black Square Bonanza (A36, A36TC and B36TP), the first general aviation aircraft in TechLog.",
+        "Bonanza: part wear, its own MEL and inspections, failures in the aircraft, Cockpit and Cabin pages.",
+        "Keep the cockpit as I left it: company crews no longer leave pumps, buses or wipers at random.",
+        "Failures set on the iniBuilds A380 EFB go in the tech log; an oil fill on a PMDG also refills the PMDG’s own oil.",
+        "Flight record: better takeoff thrust, highest level, rotate speed and taxi fuel."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.9",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.10",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.9/TechLog-Setup-v2.4.9.exe",
-        "sha256": "5603DD005DE8CE3A59DD2A0701F9558A8D611FE4EA2FBD4DC5660C4C3E948104",
-        "size": 170598785
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.10/TechLog-Setup-v2.4.10.exe",
+        "sha256": "761C79A6655580A1C7508CB30FECE9AB6131BA221180EA74DE978E7DAF9F023E",
+        "size": 170644355
     }
 }
