@@ -1,17 +1,15 @@
 {
-    "version": "2.4.10",
+    "version": "2.4.11",
     "released": "2026-12-28",
     "notes": [
-        "New aircraft: the Black Square Bonanza (A36, A36TC and B36TP), the first general aviation aircraft in TechLog.",
-        "Bonanza: part wear, its own MEL and inspections, failures in the aircraft, Cockpit and Cabin pages.",
-        "Keep the cockpit as I left it: company crews no longer leave pumps, buses or wipers at random.",
-        "Failures set on the iniBuilds A380 EFB go in the tech log; an oil fill on a PMDG also refills the PMDG’s own oil.",
-        "Flight record: better takeoff thrust, highest level, rotate speed and taxi fuel."
+        "Hotfix: “Navigation database expired” no longer appears for current data when the cycle runs over New Year.",
+        "The date can come as 2412200126, and TechLog took the start year for the end date too.",
+        "Airport codes such as LOWI are accepted again as a company base or in a schedule while the simulator runs."
     ],
-    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.10",
+    "page": "https://github.com/ersindevrim/TechLog-releases/releases/tag/v2.4.11",
     "installer": {
-        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.10/TechLog-Setup-v2.4.10.exe",
-        "sha256": "761C79A6655580A1C7508CB30FECE9AB6131BA221180EA74DE978E7DAF9F023E",
+        "url": "https://github.com/ersindevrim/TechLog-releases/releases/download/v2.4.11/TechLog-Setup-v2.4.11.exe",
+        "sha256": "3B04B53C0FCE9A0930BED3397818A4C3B1926B27AAA83DE8E61F601D4FC8FC97",
         "size": 170644355
     }
 }
